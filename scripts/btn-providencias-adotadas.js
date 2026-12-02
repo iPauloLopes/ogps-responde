@@ -9,7 +9,7 @@ function initProvidenciasBtn() {
     const btn = document.createElement('button');
     btn.classList.add ('secondary-btn');
     btn.type = 'button';
-    btn.disabled = false;
+    btn.disabled = true;
     btn.textContent = 'Copiar Providências';
 
     btn.onclick = () => {
@@ -17,6 +17,7 @@ function initProvidenciasBtn() {
         const editedText = text.replace(/#(\w+)/g, (_, k) => formData[k] || '');
         navigator.clipboard.writeText(editedText);
         window.initNotificationToast();
+        btn.disabled = true;
     };
 
     header.appendChild(btn);
