@@ -1,4 +1,7 @@
-const text = 'A manifestação foi encaminhada a #area para avaliação das informações apresentadas e adoção das providências cabíveis. Prazo de resposta à Ouvidoria: até 05 dias antes do prazo final, conforme normativo vigente.';
+const text = 
+`A manifestação foi encaminhada ao Conselho de Recursos da Previdência Social (CRPS) para avaliação das informações apresentadas e adoção das providências cabíveis.
+
+Prazo de resposta à Ouvidoria: até 05 dias antes do prazo final, conforme normativo vigente.`;
 
 function initProvidenciasBtn() {
     const header = document.querySelector('.text-header');
@@ -13,16 +16,11 @@ function initProvidenciasBtn() {
     btn.textContent = 'Copiar Providências';
 
     form.addEventListener('submit', () => {
-        const formData = Object.fromEntries(new FormData(form));
-        const editedText = text.replace(/#(\w+)/g, (match, key) => formData[key] || match);
-        console.log(editedText)
-        btn.dataset.editedText = editedText;
         btn.disabled = false;
-    }, true); //make this listener execute in capture phase
+    });
 
     btn.onclick = () => {
-        const editedText = btn.dataset.editedText
-        navigator.clipboard.writeText(editedText);
+        navigator.clipboard.writeText(text);
         window.initNotificationToast();
         btn.disabled = true;
     };
