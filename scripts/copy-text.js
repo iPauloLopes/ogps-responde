@@ -17,9 +17,6 @@ function copyToClipboard(event) {
 
     navigator.clipboard.writeText(editedText);
 
-    const secondaryBtn = document.querySelector('.secondary-btn');
-    secondaryBtn.disabled = false;
-
     text.style.display = 'none';
     newText.textContent = editedText;
     newText.style.display = 'flex';

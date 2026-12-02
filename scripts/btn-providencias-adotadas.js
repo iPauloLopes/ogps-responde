@@ -12,9 +12,16 @@ function initProvidenciasBtn() {
     btn.disabled = true;
     btn.textContent = 'Copiar Providências';
 
-    btn.onclick = () => {
+    form.addEventListener('submit', () => {
         const formData = Object.fromEntries(new FormData(form));
-        const editedText = text.replace(/#(\w+)/g, (_, k) => formData[k] || '');
+        const editedText = text.replace(/#(\w+)/g, (match, key) => formData[key] || match);
+        console.log(editedText)
+        btn.dataset.editedText = editedText;
+        btn.disabled = false;
+    }, true); //make this listener execute in capture phase
+
+    btn.onclick = () => {
+        const editedText = btn.dataset.editedText
         navigator.clipboard.writeText(editedText);
         window.initNotificationToast();
         btn.disabled = true;
