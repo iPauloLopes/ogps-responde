@@ -10,7 +10,7 @@ async function loadPage(pageUrl) {
 function importPageScripts(pageUrl) {
     window.initCopyText();
     window.initCrpsList();
-    if (pageUrl === 'pages/resposta-conclusiva/007-julgamento-marcado.html'){
+    if (pageUrl.startsWith('pages/resposta-conclusiva/')){
         window.initProvidenciasBtn();
     }
 }
