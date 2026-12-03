@@ -1,7 +1,7 @@
-const textResponsavel = 
-`Conselho de Recursos da Previdência Social (CRPS)`;
+const textResponsavelOuvid = 
+`Ouvidoria do Ministério da Previdência Social`;
 
-function initResponsavelBtn() {
+function initResponsavelOuvidBtn() {
     const header = document.querySelector('.text-header');
     const form = document.querySelector('#form');
 
@@ -18,7 +18,7 @@ function initResponsavelBtn() {
     });
 
     btn.onclick = () => {
-        navigator.clipboard.writeText(textResponsavel);
+        navigator.clipboard.writeText(textResponsavelOuvid);
         window.initNotificationToast();
         btn.disabled = true;
     };
@@ -26,6 +26,6 @@ function initResponsavelBtn() {
     header.appendChild(btn);
 }
 
-window.initResponsavelBtn = initResponsavelBtn;
+window.initResponsavelOuvidBtn = initResponsavelOuvidBtn;
 
-initResponsavelBtn();
+initResponsavelOuvidBtn();

@@ -10,9 +10,19 @@ async function loadPage(pageUrl) {
 function importPageScripts(pageUrl) {
     window.initCopyText();
     window.initCrpsList();
-    if (pageUrl.startsWith('pages/resposta-conclusiva/')){
-        window.initProvidenciasBtn();
-        window.initResponsavelBtn();
+    if (
+        pageUrl === 'pages/resposta-conclusiva/007-julgamento-marcado.html'||
+        pageUrl === 'pages/resposta-conclusiva/008-aguardando-acordao.html'
+    ){
+        window.initProvidenciasCrpsBtn();
+        window.initResponsavelCrpsBtn();
+    }
+
+    if (
+        pageUrl === 'pages/resposta-conclusiva/009-representante-legal.html'
+    ) {
+        window.initProvidenciasOuvidBtn();
+        window.initResponsavelOuvidBtn();
     }
 }
 

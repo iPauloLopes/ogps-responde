@@ -1,9 +1,9 @@
-const textProvidencias = 
-`A manifestação foi encaminhada ao Conselho de Recursos da Previdência Social (CRPS) para avaliação das informações apresentadas e adoção das providências cabíveis.
+const textProvidenciasOuvid = 
+`A presente manifestação envolve dados pessoais de terceiros, sem a devida comprovação de representação legal, como procuração, curatela ou tutela.
 
-Prazo de resposta à Ouvidoria: até 05 dias antes do prazo final, conforme normativo vigente.`;
+Dessa forma, para dar continuidade ao atendimento, é necessário o registro de nova manifestação com o mesmo teor, acompanhada da documentação comprobatória.`;
 
-function initProvidenciasBtn() {
+function initProvidenciasOuvidBtn() {
     const header = document.querySelector('.text-header');
     const form = document.querySelector('#form');
 
@@ -20,7 +20,7 @@ function initProvidenciasBtn() {
     });
 
     btn.onclick = () => {
-        navigator.clipboard.writeText(textProvidencias);
+        navigator.clipboard.writeText(textProvidenciasOuvid);
         window.initNotificationToast();
         btn.disabled = true;
     };
@@ -28,6 +28,6 @@ function initProvidenciasBtn() {
     header.appendChild(btn);
 }
 
-window.initProvidenciasBtn = initProvidenciasBtn;
+window.initProvidenciasOuvidBtn = initProvidenciasOuvidBtn;
 
-initProvidenciasBtn();
+initProvidenciasOuvidBtn();
