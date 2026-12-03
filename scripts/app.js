@@ -19,12 +19,16 @@ function importPageScripts(pageUrl) {
         window.initProvidenciasCrpsBtn();
         window.initResponsavelCrpsBtn();
     }
-
     if (
         pageUrl === 'pages/resposta-conclusiva/009-representante-legal.html'
     ) {
         window.initProvidenciasOuvidBtn();
         window.initResponsavelOuvidBtn();
+    }
+    if (
+        pageUrl.startsWith('pages/encaminhamento/')
+    ){
+        window.initEncaminhamentoCidadaoBtn();
     }
 }
 
