@@ -58,6 +58,7 @@ body {
     height: 100vh;
     position: sticky;
     top: 0;
+    user-select: none;
 }
 
 .sidebar a {
