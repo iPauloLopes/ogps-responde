@@ -1,4 +1,4 @@
-const text = 
+const textProvidencias = 
 `A manifestação foi encaminhada ao Conselho de Recursos da Previdência Social (CRPS) para avaliação das informações apresentadas e adoção das providências cabíveis.
 
 Prazo de resposta à Ouvidoria: até 05 dias antes do prazo final, conforme normativo vigente.`;
@@ -20,7 +20,7 @@ function initProvidenciasBtn() {
     });
 
     btn.onclick = () => {
-        navigator.clipboard.writeText(text);
+        navigator.clipboard.writeText(textProvidencias);
         window.initNotificationToast();
         btn.disabled = true;
     };

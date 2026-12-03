@@ -12,6 +12,7 @@ function importPageScripts(pageUrl) {
     window.initCrpsList();
     if (pageUrl.startsWith('pages/resposta-conclusiva/')){
         window.initProvidenciasBtn();
+        window.initResponsavelBtn();
     }
 }
 
