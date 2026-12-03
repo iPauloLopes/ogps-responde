@@ -97,9 +97,15 @@ body {
 }
 
 /* CONTENT CARD */
+.content-container,
+#content-container {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+}
+
 .content-container {
     padding: 24px;
-    display: flex;
 }
 
 .main-card {
