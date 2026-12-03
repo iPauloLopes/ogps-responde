@@ -13,7 +13,8 @@ function importPageScripts(pageUrl) {
     if (
         pageUrl === 'pages/resposta-conclusiva/007-julgamento-marcado.html'||
         pageUrl === 'pages/resposta-conclusiva/008-aguardando-acordao.html'||
-        pageUrl === 'pages/resposta-conclusiva/021-juntada-documentos.html'
+        pageUrl === 'pages/resposta-conclusiva/021-juntada-documentos.html'||
+        pageUrl === 'pages/resposta-conclusiva/022-prioridade-tramitacao.html'
     ){
         window.initProvidenciasCrpsBtn();
         window.initResponsavelCrpsBtn();
