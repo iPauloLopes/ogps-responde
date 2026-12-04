@@ -1,13 +1,15 @@
 <main class="content-container">
     <div class="main-card">
         <div class="main-header">
-            <h1>RI 001 - Julgado e encaminhado</h1>
-            <p>Obs.: Dar a resposta intermediária e encaminhar ao INSS em seguida.</p>
+            <h1>RC007 - Julgamento marcado</h1>
+            <p>Obs.: Marcar "não" na resolutividade.</p>
         </div>
         <form id="form" autocomplete="off" method="post">
             <input type="text" name="recurso" placeholder="Nº do recurso">
             <div id="list-container" class="crps-list"></div>
+            <input type="text" name="sessao" placeholder="Nº da sessão">
             <input type="text" name="data" placeholder="Data da sessão">
+            <input type="text" name="hora" placeholder="Hora da sessão">
         </form>
         <div class="text-header">
             <h2>Texto:</h2>
@@ -16,9 +18,11 @@
         <div class="text-box">
             <p id="text" style="white-space: pre-line;">Prezado(a) senhor(a),
 
-Informamos que, após encaminharmos sua manifestação para o Conselho de Recursos da Previdência Social (CRPS), recebemos a informação de que o recurso nº <mark>#recurso</mark>, localizado na <mark>#area</mark>, foi julgado no dia <mark>#data</mark> e encaminhado ao Instituto Nacional do Seguro Social (INSS) para as providências cabíveis decorrentes da decisão.
+Informamos que, após encaminharmos sua manifestação para o Conselho de Recursos da Previdência Social (CRPS), recebemos a informação de que o processo do Recurso nº <mark>#recurso</mark>, localizado na <mark>#area</mark>, foi incluído em pauta para julgamento. A sessão de julgamento nº <mark>#sessao</mark> está marcada para o dia <mark>#data</mark> às <mark>#hora</mark>.
 
-A fase seguinte é o cumprimento da decisão proferida ou a interposição do recurso, apresentando as contrarrazões, no prazo de 30 (trinta) dias, contado a partir da ciência da decisão.
+A fase seguinte ao trâmite processual é o encaminhamento do recurso ao Instituto Nacional do Seguro Social (INSS) para cumprimento de decisão.
+
+Por oportuno, esclarecemos que o Conselho de Recursos da Previdência Social tem recebido grande volume de processos, ocasionando atraso nos julgamentos. Diante disso, diversas ações estão sendo promovidas para diminuir o tempo de espera, como aperfeiçoamento de sistemas e capacitação de pessoal.
 
 Você pode acompanhar o andamento do seu processo pelo site ou aplicativo "Meu INSS" ou diretamente pela página oficial do CRPS: https://consultaprocessos.inss.gov.br/
 

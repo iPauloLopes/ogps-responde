@@ -11,21 +11,21 @@ function importPageScripts(pageUrl) {
     window.initCopyText();
     window.initCrpsList();
     if (
-        pageUrl === 'pages/resposta-conclusiva/007-julgamento-marcado.html'||
-        pageUrl === 'pages/resposta-conclusiva/008-aguardando-acordao.html'||
-        pageUrl === 'pages/resposta-conclusiva/021-juntada-documentos.html'||
-        pageUrl === 'pages/resposta-conclusiva/022-prioridade-tramitacao.html'
+        pageUrl === 'pages/resposta-conclusiva/rc007.html'||
+        pageUrl === 'pages/resposta-conclusiva/rc008.html'||
+        pageUrl === 'pages/resposta-conclusiva/rc021.html'||
+        pageUrl === 'pages/resposta-conclusiva/rc022.html'
     ){
         window.initProvidenciasCrpsBtn();
         window.initResponsavelCrpsBtn();
     }
     if (
-        pageUrl === 'pages/resposta-intermediaria/001-julgado-e-encaminhado.html'
+        pageUrl === 'pages/resposta-intermediaria/ri001.html'
     ){
         window.initResponsavelCrpsBtn();
     }
     if (
-        pageUrl === 'pages/resposta-conclusiva/009-representante-legal.html'
+        pageUrl === 'pages/resposta-conclusiva/rc009.html'
     ) {
         window.initProvidenciasOuvidBtn();
         window.initResponsavelOuvidBtn();
