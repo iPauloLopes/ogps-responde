@@ -20,6 +20,11 @@ function importPageScripts(pageUrl) {
         window.initResponsavelCrpsBtn();
     }
     if (
+        pageUrl === 'pages/resposta-intermediaria/001-julgado-e-encaminhado.html'
+    ){
+        window.initResponsavelCrpsBtn();
+    }
+    if (
         pageUrl === 'pages/resposta-conclusiva/009-representante-legal.html'
     ) {
         window.initProvidenciasOuvidBtn();
