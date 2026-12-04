@@ -141,7 +141,8 @@ form {
 }
 
 form input,
-form select {
+form select,
+form textarea {
     max-width: 600px;
     width: 100%;
     padding: 8px 16px;
