@@ -51,21 +51,24 @@ body {
     width: 240px;
     background-color: var(--sidebar-bg);
     color: var(--sidebar-text);
-    padding: 20px 16px;
+    padding: 20px 12px;
     overflow-y: auto;
     flex-shrink: 0;
     transition: var(--transition);
-    height: 100vh;
+    height: 98vh;
     position: sticky;
     top: 0;
     user-select: none;
+    margin: 8px;
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    border-radius: 12px;
 }
 
 .sidebar a {
     color: var(--sidebar-text);
     text-decoration: none;
     display: block;
-    padding: 10px 12px;
+    padding: 8px 12px;
     border-radius: 6px;
     font-size: 0.9rem;
     transition: var(--transition);
@@ -81,15 +84,18 @@ body {
 }
 
 .sidebar li {
-    margin-bottom: 10px;
+    margin-bottom: 4px;
+    padding-left: 16px;
 }
 
 .sidebar summary {
-    padding: 10px 12px;
+    padding: 8px 12px;
     border-radius: 6px;
     cursor: pointer;
     transition: var(--transition);
     font-size: 1.0rem;
+    margin: 4px 0px;
+    font-weight: 700;
 }
 
 .sidebar [open] summary {
@@ -106,7 +112,7 @@ body {
 }
 
 .content-container {
-    padding: 24px;
+margin: 8px;
 }
 
 .main-card {
