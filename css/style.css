@@ -74,6 +74,27 @@ body {
     transition: var(--transition);
 }
 
+.sidebar summary {
+    list-style: none;
+    display: flex;
+    gap: 8px;
+}
+
+.sidebar summary::before {
+    content: "";
+    width: 16px;
+    flex-shrink: 0;
+    background-color: currentColor;
+    mask-image: url('../icons/folder.svg');
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+}
+
+.sidebar details[open] > summary::before {
+    mask-image: url('../icons/folder-open.svg');
+}
+
 .sidebar a:hover,
 .sidebar summary:hover {
     background-color: var(--sidebar-hover);
