@@ -77,7 +77,7 @@ body {
 .sidebar summary {
     list-style: none;
     display: flex;
-    gap: 8px;
+    gap: 12px;
 }
 
 .sidebar summary::before {
