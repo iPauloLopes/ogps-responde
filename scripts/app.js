@@ -42,5 +42,9 @@ document.getElementById('sidebar-container').addEventListener('click', handlePag
 function handlePageClick(event) {
     const pageUrl = event.target.closest('a[data-page]');
     if (!pageUrl) return; //remove console error
+
+    const activePageUrl = document.querySelectorAll('.active').forEach(activeLink => activeLink.classList.remove('active'));
+    pageUrl.classList.add('active');
+
     loadPage(pageUrl.dataset.page);
 }

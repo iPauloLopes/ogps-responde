@@ -95,9 +95,13 @@ body {
     mask-image: url('../icons/folder-open.svg');
 }
 
-.sidebar a:hover,
+.sidebar a:hover:not(.active),
 .sidebar summary:hover {
     background-color: var(--sidebar-hover);
+}
+
+.sidebar .active {
+    background-color: var(--primary-color);
 }
 
 .sidebar ul {
