@@ -15,6 +15,7 @@
     --warning-color: #f59e0b;
     --error-color: #ef4444;
     --transition: all 0.2s ease-in-out;
+    --logo: url('../images/logo-light-ouvidoria.png')
 }
 
 @media (prefers-color-scheme: dark) {    
@@ -31,6 +32,7 @@
         --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -4px rgba(0, 0, 0, 0.5);
         --text-primary: #f8fafc;
         --text-secondary: #94a3b8;
+        --logo: url('../images/logo-dark-ouvidoria.png')
     }
 }
 
@@ -272,4 +274,83 @@ mark {
     border-radius: 6px;
     box-shadow: var(--card-shadow);
     color: var(--sidebar-text);
+}
+
+/* HOME PAGE */
+
+.home-page {
+    text-align: center;
+    padding: 40px 28px;
+}
+
+.home-header img {
+    content: var(--logo);
+    max-width: 30rem;
+    margin-bottom: 24px;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.home-nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-top: 8px;
+}
+
+.home-nav-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 24px 16px;
+    background-color: var(--background-light);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--text-primary);
+    transition: var(--transition);
+}
+
+.home-nav-card:hover {
+    border-color: var(--primary-color);
+    background-color: var(--card-bg);
+    box-shadow: var(--card-shadow);
+}
+
+.home-nav-card:hover .home-nav-card-icon {
+    background-color: var(--primary-color);
+}
+
+.home-nav-card-icon {
+    width: 3rem;
+    height: 3rem;
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-mode: alpha;
+    flex-shrink: 0;
+    transition: var(--transition);
+}
+
+.card-icon-denuncia {
+    mask-image: url(../icons/denuncia-icon.svg);
+    background-color: var(--text-primary);
+}
+
+.card-icon-pericia {
+    mask-image: url(../icons/pericia-icon.svg);
+    background-color: var(--text-primary);
+}
+
+.home-nav-content h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: var(--text-primary);
+}
+
+.home-nav-content p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
 }

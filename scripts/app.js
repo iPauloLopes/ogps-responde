@@ -48,3 +48,7 @@ function handlePageClick(event) {
 
     loadPage(pageUrl.dataset.page);
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+    loadPage('pages/home.html');
+});
