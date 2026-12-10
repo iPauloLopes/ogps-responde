@@ -41,6 +41,8 @@
     margin: 0;
     padding: 0;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scrollbar-width: thin;
+    scrollbar-color: var(--text-primary) #00000000;
 }
 
 body {
@@ -55,7 +57,7 @@ body {
     width: 240px;
     background-color: var(--sidebar-bg);
     color: var(--sidebar-text);
-    padding: 20px 12px;
+    padding: 20px 0px;
     overflow-y: auto;
     flex-shrink: 0;
     transition: var(--transition);
@@ -90,6 +92,13 @@ body {
     list-style: none;
     display: flex;
     gap: 12px;
+    padding: 12px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 1.0rem;
+    margin: 4px 12px;
+    font-weight: 700;
 }
 
 .sidebar summary::before {
@@ -133,7 +142,7 @@ body {
     font-size: 1rem;
     font-weight: 700;
     color: var(--sidebar-text);
-    margin: 0px;
+    margin: 0px 12px;
 }
 
 .sidebar-home-icon {
@@ -145,16 +154,6 @@ body {
     mask-size: contain;
     mask-repeat: no-repeat;
     mask-position: center;
-}
-
-.sidebar summary {
-    padding: 12px 16px;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: var(--transition);
-    font-size: 1.0rem;
-    margin: 4px 0px;
-    font-weight: 700;
 }
 
 .sidebar [open] summary {
