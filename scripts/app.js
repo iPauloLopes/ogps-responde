@@ -14,7 +14,8 @@ function importPageScripts(pageUrl) {
         pageUrl === 'pages/resposta-conclusiva/rc007.html'||
         pageUrl === 'pages/resposta-conclusiva/rc008.html'||
         pageUrl === 'pages/resposta-conclusiva/rc021.html'||
-        pageUrl === 'pages/resposta-conclusiva/rc022.html'
+        pageUrl === 'pages/resposta-conclusiva/rc022.html'||
+        pageUrl === 'pages/resposta-conclusiva/rc023.html'
     ){
         window.initProvidenciasCrpsBtn();
         window.initResponsavelCrpsBtn();

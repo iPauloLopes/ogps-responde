@@ -1,0 +1,48 @@
+<main class="content-container">
+    <div class="main-card">
+        <div class="main-header">
+            <h1>RC023 - Recurso em análise</h1>
+            <p>Obs.: O campo "Nº da junta" só é necessário para as respostas relacionadas a conselheiro.</p>
+        </div>
+        <form id="form" autocomplete="off" method="post">
+            <input type="text" name="recurso" placeholder="Nº do recurso">
+            <select name="andamento">
+                <option value="" selected disabled>Andamento do recurso</option>
+
+                <option value="aguarda a sua distribuição para uma Junta de Recursos (JR), que será responsável por conduzir e julgar o caso">Aguardando distribuição para uma junta</option>
+                <option value="localizado na #area, aguarda distribuição ao(à)  Conselheiro(a) Relator(a) para conhecer do recurso">Aguardando distribuição ao conselheiro</option>
+                <option value="localizado na #area, foi distribuído ao(à)  Conselheiro(a) Relator(a) para conhecer do recurso. A fase seguinte ao trâmite processual é a inclusão do processo em pauta de julgamento">Distribuído ao conselheiro</option>
+                <option value="foi encaminhado para Perícia Médica Federal (PMF), onde aguarda análise da referida Unidade. A fase seguinte ao trâmite processual é o retorno do recurso ao(à) Conselheiro(a) Relator(a) para análise e inclusão em pauta de julgamento">Encaminhado a PMF</option>
+            </select>
+            <div id="list-container" class="crps-list"></div>
+        </form>
+        <div class="text-header">
+            <h2>Texto:</h2>
+            <button id="submit-btn" type="submit" form="form">Copiar Texto</button>
+        </div>
+        <div class="text-box">
+            <p id="text" style="white-space: pre-line;">Prezado(a) senhor(a),
+
+Informamos que, após encaminharmos sua manifestação para o Conselho de Recursos da Previdência Social (CRPS), recebemos a informação de que o processo de Recurso nº <mark>#recurso</mark>, <mark>#andamento</mark>, observando-se as prioridades definidas no art. 69-A, da Lei nº 9.784, 29 de janeiro de 1999, que regula o processo administrativo federal, bem como a ordem cronológica de distribuição prevista no Regimento Interno do Conselho de Recursos da Previdência Social - CRPS (Portaria MTP nº 4.061, 12 de dezembro de 2022).
+
+Aproveitamos para esclarecer que o CRPS tem recebido um grande número de processos, o que tem causado alguns atrasos nas análises. Para tentar reduzir esse tempo de espera, estão sendo tomadas várias ações, como melhorias nos sistemas e capacitação dos funcionários.
+
+Você pode acompanhar o andamento do seu processo pelo site ou aplicativo “Meu INSS” ou diretamente pela página oficial do CRPS: https://consultaprocessos.inss.gov.br/
+
+Agradecemos o seu contato e nos colocamos à disposição para os esclarecimentos necessários.
+
+Atenciosamente,
+
+Ouvidoria-Geral
+
+Ministério da Previdência Social
+
+
+Siga-nos nas redes sociais:
+Facebook https://www.facebook.com/minprevidencia/
+Instagram https://www.instagram.com/minprevidencia/
+Youtube https://www.youtube.com/@minprevidencia/</p>
+            <p id="newText" style="white-space: pre-line;"></p>
+        </div>
+    </div>
+</main>
