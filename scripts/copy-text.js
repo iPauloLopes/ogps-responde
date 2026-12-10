@@ -13,7 +13,9 @@ function copyToClipboard(event) {
     const formElement = event.target;
     const formData = Object.fromEntries(new FormData(formElement));
 
-    const editedText = text.textContent.replace(/#(\w+)/g, (match, key) => formData[key] || match);
+    //this runs twice so nested keys like in rc023 are replaced
+    let editedText = text.textContent.replace(/#(\w+)/g, (match, key) => formData[key] || match);
+    editedText = editedText.replace(/#(\w+)/g, (match, key) => formData[key] || match);
 
     navigator.clipboard.writeText(editedText);
 
