@@ -84,7 +84,8 @@ body {
     border-radius: 6px;
     font-size: 0.9rem;
     transition: var(--transition);
-    margin-left: 16px;
+    margin-left: 20px;
+    margin-right: 12px;
     margin-bottom: 8px;
 }
 
