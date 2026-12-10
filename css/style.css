@@ -119,7 +119,7 @@ body {
 
 .sidebar a:hover:not(.active),
 .sidebar summary:hover,
-.sidebar-home a:hover {
+.sidebar-home a:hover:not(.active) {
     background-color: var(--sidebar-hover);
 }
 
